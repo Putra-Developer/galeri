@@ -1,0 +1,59 @@
+[
+    {
+        "id" : 1,
+        "judul" : "Belajar Coding Di Perpustakaan Wilayah Aceh (Puswil)",
+        "vidio" : "belajar",
+        "deskripsi" : "Ini adalah video kenangan kami saat belajar coding di perpustakaan wilayah aceh (puswil). Puswil jadi bukti nyata awal kami dekat satu sama lain.",
+        "kategori" : "Belajar Coding",
+        "link" : "vidioD",
+        "durasi": "00:12",
+        "gambar" : "belajar.webp",
+        "tanggal" : "2025-02-20",
+        "perilis" : "Putra Pratama",
+        "foto" : "pelantikan.webp"
+        
+    },
+
+    {
+        "id" : 2,
+        "judul" : "First Date",
+        "vidio" : "first date",
+        "deskripsi" : "Vidio ini rangkuman dari momen first date kami yang masih malu-malu dan canggung.Biasalah awal pdkt wkwkwkwkwk",
+        "link" : "vidioD",
+        "kategori" : "Date",
+        "durasi": "00:21",
+        "gambar" : "firstDate.webp",
+        "tanggal" : "2025-03-10",
+        "perilis" : "Kaezturi",
+        "foto" : "acara 1.webp"
+    },
+
+    {
+        "id" : 3,
+        "judul" : "Makan Momoyo",
+        "vidio" : "momoyo",
+        "deskripsi" : "Ini vidio kami makan momoyo waktu itu lagi kepengen makan momoyo jadi yaaa langsung saja ke momoyo batoh hahahahah.",
+        "link" : "vidioD",
+        "kategori" : "Makan-Makan",
+        "durasi": "00:20",
+        "gambar" : "makan.webp",
+        "tanggal" : "2025-04-13",
+        "perilis" : "Putra Pratama",
+        "foto" : "pelantikan.webp"
+    },
+
+    {
+        "id" : 4,
+        "judul" : "Ulang Tahun Yeti",
+        "vidio" : "ultah yeti",
+        "deskripsi" : "Vidio ini kami ambil waktu acara ulang tahun Yeti ke 19 disini kami cuma buat vidio makan doang supaya jadi kenangan hahaha.",
+        "link" : "vidioD",
+        "kategori" : "Ulang Tahun",
+        "durasi": "00:12",
+        "gambar" : "hbd.webp",
+        "tanggal" : "2025-04-15",
+        "perilis" : "Kaezturi",
+        "foto" : "acara 1.webp"
+    }
+   
+]
